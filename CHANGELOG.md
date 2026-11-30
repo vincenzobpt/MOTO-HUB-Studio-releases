@@ -2,6 +2,25 @@
 
 MOTO-HUB Studio is free to download from the [Releases](https://github.com/vincenzobpt/MOTO-HUB-Studio-releases/releases) page, with a free licence key from the [MOTO-HUB website](https://motohub.techub.eu/studio/licence/). Each release also carries Studio's modules, which Studio downloads by itself.
 
+## 2.8.0
+
+_Released 30 November 2026._
+
+### ✨ New
+
+- **Up to 20 app slots** on a dash (it was 8). (Dash)
+- **More BMW bike data:** fuel, range, lean angle, front and rear tyre pressure, outside temperature and odometer can go on a dash. BMW data is still in testing. (Dash)
+- **Publish** button next to Save, with a new publish window that previews your dash. (Dash)
+
+### 🔧 Fixed
+
+- One element that cannot be drawn no longer blanks the whole editor. (Dash)
+- The Dash toolbar fits in a small window. (Dash)
+
+Slots 9 to 20 need **MOTO-HUB SOLO 0.1.81**: an older app does not accept a dash that uses them. The new BMW data needs SOLO 0.1.78 or later.
+
+Studio offers the update the next time you open it, or choose Help ▸ Check for updates.
+
 ## 2.7.0
 
 _Released 24 November 2026._

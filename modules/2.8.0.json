@@ -1,0 +1,50 @@
+{
+    "version": "2.8.0",
+    "modules": {
+        "dashboards": {
+            "url": "https://github.com/vincenzobpt/MOTO-HUB-Studio-releases/releases/download/v2.8.0/dashboards.mhs",
+            "size": 2214,
+            "sha256": "0d1e522d2392bdecf610610deab24cf3360a9421b1498c4df57de26b93e20ed9"
+        },
+        "looks": {
+            "url": "https://github.com/vincenzobpt/MOTO-HUB-Studio-releases/releases/download/v2.8.0/looks.mhs",
+            "size": 545214,
+            "sha256": "4da07f9ea6abc6194b3e915633bc3231650856ac52947ec4c57ccf5408b2b497"
+        },
+        "trips": {
+            "url": "https://github.com/vincenzobpt/MOTO-HUB-Studio-releases/releases/download/v2.8.0/trips.mhs",
+            "size": 649016,
+            "sha256": "33d7bc3a8f7146593fa3d1ba650b20bec0c782fd08e8b2abc6723cc5ba0e8280"
+        },
+        "places": {
+            "url": "https://github.com/vincenzobpt/MOTO-HUB-Studio-releases/releases/download/v2.8.0/places.mhs",
+            "size": 451397,
+            "sha256": "e7842b832842df9130c80f11f48ecaae265ca64a28fcb9eb9f82ac4f79e42863"
+        },
+        "planner": {
+            "url": "https://github.com/vincenzobpt/MOTO-HUB-Studio-releases/releases/download/v2.8.0/planner.mhs",
+            "size": 262292,
+            "sha256": "6512d43a2e61b7c97887a822572982a15411f1ef1c95bdd26b6d5f78a502eefa"
+        },
+        "worldpreview": {
+            "url": "https://github.com/vincenzobpt/MOTO-HUB-Studio-releases/releases/download/v2.8.0/worldpreview.mhs",
+            "size": 472262,
+            "sha256": "20c338be6e4f91cca88fe100f85a9ee4701204096032dd032993e294a63205b1"
+        },
+        "flyby": {
+            "url": "https://github.com/vincenzobpt/MOTO-HUB-Studio-releases/releases/download/v2.8.0/flyby.mhs",
+            "size": 763804,
+            "sha256": "61796a1b5e12b4dbdf960cdeb1fdd53e86414bb036c5959f42cd6391791101cb"
+        },
+        "simulator": {
+            "url": "https://github.com/vincenzobpt/MOTO-HUB-Studio-releases/releases/download/v2.8.0/simulator.mhs",
+            "size": 200167,
+            "sha256": "8e878da8e266c1834d47466e0208e5026ae633cf1a783b6e9c38f7b4bdfbeb6b"
+        },
+        "android": {
+            "url": "https://github.com/vincenzobpt/MOTO-HUB-Studio-releases/releases/download/v2.8.0/android.mhs",
+            "size": 303042,
+            "sha256": "e6b4f2a3f7a47a4733b1c355e0c9db6d03aa240d0034bdd17dd3bfb9dc894afe"
+        }
+    }
+}
