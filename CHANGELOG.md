@@ -2,6 +2,17 @@
 
 MOTO-HUB Studio is free to download from the [Releases](https://github.com/vincenzobpt/MOTO-HUB-Studio-releases/releases) page, with a free licence key from the [MOTO-HUB website](https://motohub.techub.eu/studio/licence/). Each release also carries Studio's modules, which Studio downloads by itself.
 
+## 2.8.1
+
+_Released 30 November 2026._
+
+### 🔧 Fixed
+
+- Dashes that use app slots 9 to 20 now say they need **MOTO-HUB SOLO 0.1.81**, so an older app no longer gets a dash it cannot open. (Dash)
+- An element that cannot be drawn is now written to Studio's log, so it can be fixed. (Dash)
+
+Studio offers the update the next time you open it, or choose Help ▸ Check for updates.
+
 ## 2.8.0
 
 _Released 30 November 2026._
