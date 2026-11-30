@@ -30,13 +30,13 @@
 
 <!-- virustotal:start -->
 Every Studio package is scanned by [VirusTotal](https://www.virustotal.com), which checks it with dozens of
-antivirus engines. For **Studio 2.7.0**, 1 of 56 engines flagged the macOS package: Microsoft's machine-learning heuristic reports it as `Trojan:Script/Wacatac.B!ml`. The other 55 engines found nothing, and the Windows and Linux packages are clean. We believe it is a false positive and have not been able to confirm it yet. Open the reports yourself:
+antivirus engines. For **Studio 2.8.0** no engine flagged anything. Open the reports yourself:
 
 | Package | VirusTotal report | SHA-256 |
 |---|---|---|
-| 🍎 macOS | [**1/56 detections**](https://www.virustotal.com/gui/file/dbe496952792eadf372724ec6856d0c037889e45fb97e88e32cf26d5cc7ba519) | `dbe496952792eadf372724ec6856d0c037889e45fb97e88e32cf26d5cc7ba519` |
-| 🪟 Windows | [**0/52 detections**](https://www.virustotal.com/gui/file/115797ddb636c4f2c5415f319b345d099f407db26134446678d5b0221cf19888) | `115797ddb636c4f2c5415f319b345d099f407db26134446678d5b0221cf19888` |
-| 🐧 Linux | [**0/52 detections**](https://www.virustotal.com/gui/file/fbb5d6e99bebc644aac78ba5737f2f80cb5685f7bdbc94f18b8723f4292da5c3) | `fbb5d6e99bebc644aac78ba5737f2f80cb5685f7bdbc94f18b8723f4292da5c3` |
+| 🍎 macOS | [**0/56 detections**](https://www.virustotal.com/gui/file/e8a4fbbed2225b4436eac6dbe6fd82b5f18b246c768ab4ad9084dcbccd3ec4b0) | `e8a4fbbed2225b4436eac6dbe6fd82b5f18b246c768ab4ad9084dcbccd3ec4b0` |
+| 🪟 Windows | [**0/55 detections**](https://www.virustotal.com/gui/file/3d55188fb640fba66e8442b6e77a8150a490bbbddd7cd327a290cc2f7bc44e64) | `3d55188fb640fba66e8442b6e77a8150a490bbbddd7cd327a290cc2f7bc44e64` |
+| 🐧 Linux | [**0/51 detections**](https://www.virustotal.com/gui/file/37244bea7d89b89b8cc25a26fa111a7445f796b17b4fde1c8516ca1b605748d0) | `37244bea7d89b89b8cc25a26fa111a7445f796b17b4fde1c8516ca1b605748d0` |
 
 The SHA-256 tells you that your download is the same file VirusTotal scanned: it must match the one on the report page.
 <!-- virustotal:end -->
