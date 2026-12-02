@@ -2,6 +2,20 @@
 
 MOTO-HUB Studio is free to download from the [Releases](https://github.com/vincenzobpt/MOTO-HUB-Studio-releases/releases) page, with a free licence key from the [MOTO-HUB website](https://motohub.techub.eu/studio/licence/). Each release also carries Studio's modules, which Studio downloads by itself.
 
+## 2.9.0
+
+_Released 2 December 2026._
+
+### ✨ New
+
+- **16 new gauge styles** for speed, revs, fuel, coolant, throttle, engine load and battery: fan, ring, comet, dots, blocks, glow, knob, liquid, pulse, LCD and more. A dash that uses them needs **MOTOHUB SOLO 0.1.82**. (Dash)
+- **Real 3D traffic:** cars drive the streets around the route and parked cars line the kerbs in towns, in the preview and in rendered films. Turn them on or off with **Parked cars** and **Moving traffic**.
+
+### 🔧 Fixed
+
+- The Mini and Pulse coolant cards now turn red at 105 °C. (Dash)
+- The hold gesture is now labelled **Hold** in the Inspector.
+
 ## 2.8.1
 
 _Released 30 November 2026._
