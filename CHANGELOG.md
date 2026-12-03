@@ -2,6 +2,15 @@
 
 MOTO-HUB Studio is free to download from the [Releases](https://github.com/vincenzobpt/MOTO-HUB-Studio-releases/releases) page, with a free licence key from the [MOTO-HUB website](https://motohub.techub.eu/studio/licence/). Each release also carries Studio's modules, which Studio downloads by itself.
 
+## 2.10.0
+
+_Released 3 December 2026._
+
+### ✨ New
+
+- **Real 3D trees:** softer, fuller trees in World Preview and in rendered films, with the right species for each place: cypresses, olives, holm oaks and umbrella pines in the Mediterranean, birches up north, poplars in the plains, eucalypts in the southern continents.
+- **Seasons:** the 3D world follows today's date, with bare trees and snowy firs in winter. Flyby films get a new **Winter** look, and **Today's season** replaces "As always".
+
 ## 2.9.0
 
 _Released 2 December 2026._
