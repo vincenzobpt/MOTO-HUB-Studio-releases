@@ -2,6 +2,24 @@
 
 MOTO-HUB Studio is free to download from the [Releases](https://github.com/vincenzobpt/MOTO-HUB-Studio-releases/releases) page, with a free licence key from the [MOTO-HUB website](https://motohub.techub.eu/studio/licence/). Each release also carries Studio's modules, which Studio downloads by itself.
 
+## 2.11.0
+
+_Released 5 December 2026._
+
+### ✨ New
+
+- **A complete Layout editor in Dash:** an Elements list to pick any widget, also one under another, Shift-click to pick more, drag to restack, hide a widget on the bike or lock it in place. The inspector sets position and size to the pixel, with nudge, align, distribute and same width or height.
+- **Zoom the layout:** the mouse wheel zooms around the pointer, the middle button moves the view, and a bar over Elements has zoom out, zoom in and Fit.
+- **See-through cards:** every card, and the map, app and camera views, has a background opacity and a place in the stack.
+- **Lean angle widget:** choose its parts and set seven colours.
+- **Rev sweep:** a new sweep band style for the rev strip, with the revs number on or off.
+- **No OBD adapter?** Engine cards sweep under a "No OBD connected" sign in the preview.
+
+### 🔧 Fixed
+
+- Free positioning shows where the screen ends, and boxes dragged off it can still be picked.
+- World Preview: the Driver's view now rides on bridge decks.
+
 ## 2.10.0
 
 _Released 3 December 2026._
