@@ -30,13 +30,13 @@
 
 <!-- virustotal:start -->
 Every Studio package is scanned by [VirusTotal](https://www.virustotal.com), which checks it with dozens of
-antivirus engines. For **Studio 2.11.0** no engine flagged anything. Open the reports yourself:
+antivirus engines. For **Studio 2.12.0**, 1 of 56 engines flagged the macOS package: Microsoft's machine-learning heuristic reports it as `Trojan:Script/Wacatac.B!ml`. The other 55 engines found nothing, and the Windows and Linux packages are clean. We believe it is a false positive: the same heuristic flagged Studio 2.7.0 and cleared Studio 2.8.0, built the same way. Open the reports yourself:
 
 | Package | VirusTotal report | SHA-256 |
 |---|---|---|
-| 🍎 macOS | [**0/55 detections**](https://www.virustotal.com/gui/file/bfb2e9cf4223f2c786228380ea9b637952b4801a40fee389c86f2c116dbf7054) | `bfb2e9cf4223f2c786228380ea9b637952b4801a40fee389c86f2c116dbf7054` |
-| 🪟 Windows | [**0/54 detections**](https://www.virustotal.com/gui/file/0ba6ce51bd7f3b6d32e723fe6586d461c51ac5ae902f773b82043ae9839f3515) | `0ba6ce51bd7f3b6d32e723fe6586d461c51ac5ae902f773b82043ae9839f3515` |
-| 🐧 Linux | [**0/50 detections**](https://www.virustotal.com/gui/file/377abf66abd8aa96e1c64b66157407ea755e512c97e1d689c341cdfa16c57aca) | `377abf66abd8aa96e1c64b66157407ea755e512c97e1d689c341cdfa16c57aca` |
+| 🍎 macOS | [**1/56 detections**](https://www.virustotal.com/gui/file/34361543bd8801841ea8a4a8af810207f6a034b0d2c2d2e9ee3a40f0f2109c5b) | `34361543bd8801841ea8a4a8af810207f6a034b0d2c2d2e9ee3a40f0f2109c5b` |
+| 🪟 Windows | [**0/50 detections**](https://www.virustotal.com/gui/file/d3f5b9ca3fbefd360a02f369043c4d1a61b7b446e0bc00424eedcf2d302452d2) | `d3f5b9ca3fbefd360a02f369043c4d1a61b7b446e0bc00424eedcf2d302452d2` |
+| 🐧 Linux | [**0/53 detections**](https://www.virustotal.com/gui/file/fd58a1853235a09f63d8009ae82745bd60fb2640cddee98e6ee2a3008080557a) | `fd58a1853235a09f63d8009ae82745bd60fb2640cddee98e6ee2a3008080557a` |
 
 The SHA-256 tells you that your download is the same file VirusTotal scanned: it must match the one on the report page.
 <!-- virustotal:end -->
