@@ -2,6 +2,17 @@
 
 MOTO-HUB Studio is free to download from the [Releases](https://github.com/vincenzobpt/MOTO-HUB-Studio-releases/releases) page, with a free licence key from the [MOTO-HUB website](https://motohub.techub.eu/studio/licence/). Each release also carries Studio's modules, which Studio downloads by itself.
 
+## 2.12.0
+
+_Released 6 December 2026._
+
+### ✨ New
+
+- **11 new data cards in Dash:** Engine data, Fuel trims, Lambda & throttle, Oxygen sensors, Catalyst, ECU & outside and Fault counters from an OBD adapter; Tyres & odometer from a BMW TFT; Lap times, Motion sensors and GPS details from the phone.
+- **Where a number comes from:** select a card and open its options. The new **Data** section lists each reading and its source: the phone, the bike's TFT, or the OBD adapter with the PID.
+- **New OBD readings for your dashboards:** lambda, relative throttle, catalyst temperatures and ECU voltage, with their help cards and the no-adapter sweep.
+- A dashboard that uses the new cards or readings asks for **MOTOHUB SOLO 0.1.86 or newer**, so an older app never shows it with cards missing.
+
 ## 2.11.0
 
 _Released 5 December 2026._
