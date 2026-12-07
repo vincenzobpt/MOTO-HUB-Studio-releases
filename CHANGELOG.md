@@ -2,6 +2,27 @@
 
 MOTO-HUB Studio is free to download from the [Releases](https://github.com/vincenzobpt/MOTO-HUB-Studio-releases/releases) page, with a free licence key from the [MOTO-HUB website](https://motohub.techub.eu/studio/licence/). Each release also carries Studio's modules, which Studio downloads by itself.
 
+## 2.13.0
+
+_Released 7 December 2026._
+
+### ✨ New
+
+- **Two fuel cards in Dash:** **Fuel consumption (OBD)** and **Fuel tank (OBD)** show what the phone works out from an OBD adapter on bikes whose engine reports no fuel use, once you set the engine size in the app: flow, consumption now and on average, fuel used and left, range and this ride.
+- **Fuel readings for your own widgets:** the same estimate is in the list of readings, in L/100 km, km/L or mpg.
+- **Mouse mode in Dash:** a Mouse mode button for the dock and Controls (under "Phone and system") and a Mouse mode tile for the Apps panel. On the bike they put a pointer over the app in the map panel, moved with the handlebar arrows. A dashboard with the Mouse mode button asks for **MOTOHUB SOLO 0.1.87 or newer**.
+- A dashboard that uses the fuel cards or readings asks for **MOTOHUB SOLO 0.1.87 or newer**, so an older app never shows it with empty numbers.
+
+### 🔧 Fixed
+
+- Studio no longer crashes at every launch after an unusual screen size was typed in the T-Box simulator: a size the simulator cannot use is never saved, and a bad saved one goes back to the default screen.
+- A remembered zoom or window size out of range no longer opens the canvas too far zoomed or a window larger than your screens.
+- Windows: an ffmpeg you copied into Studio's folder now survives updates. Studio also finds ffmpeg in its data folder (%APPDATA%\MOTO-HUB Studio) and where winget, Scoop and Chocolatey install it.
+- Dash: a copy of a shared dash is now your own, no longer tied to the original; a name in Cyrillic, Thai or Chinese gets its own file; a dash file over 1 MB is no longer treated as edited outside Dash.
+- Dash: a dash from someone else is cut to four columns of four cards before it opens, and Studio gives up on a community download that stops moving.
+- Dash layout: free positioning drags on the screen you picked, the column arrows follow a mirrored dash and stay off towards a full column, a style tile adds its card on a dash with no column yet, and a hidden map no longer counts as a map.
+- Real 3D, in World Preview, Places and Flyby: missing relief is asked for again, a bridge beside your road sits at the right height, and the traffic follows the time of day of the film.
+
 ## 2.12.0
 
 _Released 6 December 2026._
