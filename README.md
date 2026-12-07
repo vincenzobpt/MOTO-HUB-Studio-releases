@@ -30,13 +30,13 @@
 
 <!-- virustotal:start -->
 Every Studio package is scanned by [VirusTotal](https://www.virustotal.com), which checks it with dozens of
-antivirus engines. For **Studio 2.12.0**, 1 of 56 engines flagged the macOS package: Microsoft's machine-learning heuristic reports it as `Trojan:Script/Wacatac.B!ml`. The other 55 engines found nothing, and the Windows and Linux packages are clean. We believe it is a false positive: the same heuristic flagged Studio 2.7.0 and cleared Studio 2.8.0, built the same way. Open the reports yourself:
+antivirus engines. For **Studio 2.13.0** no engine flagged anything. Open the reports yourself:
 
-| Package | VirusTotal report | SHA-256 |
+| File | VirusTotal report | SHA-256 |
 |---|---|---|
-| 🍎 macOS | [**1/56 detections**](https://www.virustotal.com/gui/file/34361543bd8801841ea8a4a8af810207f6a034b0d2c2d2e9ee3a40f0f2109c5b) | `34361543bd8801841ea8a4a8af810207f6a034b0d2c2d2e9ee3a40f0f2109c5b` |
-| 🪟 Windows | [**0/50 detections**](https://www.virustotal.com/gui/file/d3f5b9ca3fbefd360a02f369043c4d1a61b7b446e0bc00424eedcf2d302452d2) | `d3f5b9ca3fbefd360a02f369043c4d1a61b7b446e0bc00424eedcf2d302452d2` |
-| 🐧 Linux | [**0/53 detections**](https://www.virustotal.com/gui/file/fd58a1853235a09f63d8009ae82745bd60fb2640cddee98e6ee2a3008080557a) | `fd58a1853235a09f63d8009ae82745bd60fb2640cddee98e6ee2a3008080557a` |
+| 🍎 macOS | [**0/55 detections**](https://www.virustotal.com/gui/file/522bed0b88c44166570c47fb7e51c20256ca50af1f1edf228bfe5bf30d8bdb2d) | `522bed0b88c44166570c47fb7e51c20256ca50af1f1edf228bfe5bf30d8bdb2d` |
+| 🪟 Windows | [**0/56 detections**](https://www.virustotal.com/gui/file/8c508428eeb8f7b575e6ac353ff451ace4705f84cd0f4e069e2104eaf820f540) | `8c508428eeb8f7b575e6ac353ff451ace4705f84cd0f4e069e2104eaf820f540` |
+| 🐧 Linux | [**0/50 detections**](https://www.virustotal.com/gui/file/b766a9170b5c1275cab38cefa0c816c9010982437bb6282d68f23d3285f64d3c) | `b766a9170b5c1275cab38cefa0c816c9010982437bb6282d68f23d3285f64d3c` |
 
 The SHA-256 tells you that your download is the same file VirusTotal scanned: it must match the one on the report page.
 <!-- virustotal:end -->
