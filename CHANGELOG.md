@@ -2,6 +2,22 @@
 
 MOTO-HUB Studio is free to download from the [Releases](https://github.com/vincenzobpt/MOTO-HUB-Studio-releases/releases) page, with a free licence key from the [MOTO-HUB website](https://motohub.techub.eu/studio/licence/). Each release also carries Studio's modules, which Studio downloads by itself.
 
+## 2.14.0
+
+_Released 9 December 2026._
+
+### ✨ New
+
+- **Vintage speedometer and rev counter in Dash:** 1970s-style gauges in the Speed and Revs looks, with an odometer from your OBD adapter, calibrated. A dashboard with them asks for **MOTOHUB SOLO 0.1.89 or newer**; older apps draw classic gauges.
+- **Speed limit card:** a road sign with the current limit; "Sign and speed" adds your speed, in the warning colour when you are over.
+- **Bigger layouts:** up to 6 columns of 6 cards. A dashboard beyond 4 columns of 4 cards asks for **MOTOHUB SOLO 0.1.89 or newer**.
+- **Corner radius in % or fixed px:** in px every card, button and dock gets the same corner.
+- **20:9 phone screen** (1080 × 2400) in the look screens and the T-Box simulator presets.
+
+### 🔧 Fixed
+
+- Dash: the fuel card no longer disappears without a tank range; it says "Set tank range in Garage".
+
 ## 2.13.0
 
 _Released 7 December 2026._
