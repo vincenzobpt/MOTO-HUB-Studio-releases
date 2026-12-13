@@ -2,6 +2,18 @@
 
 MOTO-HUB Studio is free to download from the [Releases](https://github.com/vincenzobpt/MOTO-HUB-Studio-releases/releases) page, with a free licence key from the [MOTO-HUB website](https://motohub.techub.eu/studio/licence/). Each release also carries Studio's modules, which Studio downloads by itself.
 
+## 2.15.0
+
+_Released 13 December 2026._
+
+### ✨ New
+
+- **Colour on the rail:** every workspace and every Dash page has its own colour, red at the top to pink at the bottom. Settings ▸ Appearance offers three icon styles (Coloured, Tiles, Monochrome) and eight accent colours.
+- **Image card in Dash:** your own picture or logo on the dash, from this computer. Fit, Fill, Stretch or the new Repeat, which tiles the picture as a pattern. Animated GIFs play on the motorcycle with **MOTOHUB SOLO 0.1.91 or newer**; older apps show the first frame, and Repeat as Fit. Dashes with GIFs can be shared with the community.
+- **The main map can go:** remove or hide the map of your main dash like any other card.
+- **Rides filmed with Ride Cam:** a ride recorded with "Start + video" on the phone shows a video badge. Its clips download only when you ask, with progress and Stop, and the Replay gets a Video panel in step with the cursor, with Show in Finder. Needs **MOTOHUB SOLO 0.1.91 or newer** on the phone.
+- Studio asks before you split or join a filmed ride, because the new rides lose the link to the video.
+
 ## 2.14.0
 
 _Released 9 December 2026._
