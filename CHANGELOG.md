@@ -2,6 +2,22 @@
 
 MOTO-HUB Studio is free to download from the [Releases](https://github.com/vincenzobpt/MOTO-HUB-Studio-releases/releases) page, with a free licence key from the [MOTO-HUB website](https://motohub.techub.eu/studio/licence/). Each release also carries Studio's modules, which Studio downloads by itself.
 
+## 2.16.0
+
+_Released 15 December 2026._
+
+### ✨ New
+
+- **Ungroup in Dash:** take the Speed and Engine revs widgets apart into background and pointer (and glass, on the Vintage dials), and put a picture or any other card between them. A new style reaches all the pieces, and each detail switches on or off by itself. On the motorcycle it needs **MOTOHUB SOLO 0.1.92 or newer**.
+- **Group in Dash:** several widgets move and resize together. Elements is now a tree, with groups and pieces, their order, on/off and lock.
+- **Dashboard over your video:** the film shows real maps in the style of your phone, flat or in 3D, with your route and the real time of the ride. Widgets with no recorded data stay out of the film.
+- **The right time for every ride:** a ride recorded with **MOTOHUB SOLO 0.1.92 or newer** is shown in the time zone it started in.
+- **Date on the clock:** in Dashboards, the clock element can show the date as day/month/year or month/day/year. It needs **MOTOHUB SOLO 0.1.92 or newer**; older apps show the time.
+
+### 🔧 Fixed
+
+- **Rev strip in Dash:** the last number is no longer cut in the preview.
+
 ## 2.15.0
 
 _Released 13 December 2026._
