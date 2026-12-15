@@ -30,13 +30,13 @@
 
 <!-- virustotal:start -->
 Every Studio package is scanned by [VirusTotal](https://www.virustotal.com), which checks it with dozens of
-antivirus engines. For **Studio 2.15.0** no engine flagged anything. Open the reports yourself:
+antivirus engines. For **Studio 2.16.0** no engine flagged anything. Open the reports yourself:
 
 | File | VirusTotal report | SHA-256 |
 |---|---|---|
-| 🍎 macOS | [**0/56 detections**](https://www.virustotal.com/gui/file/0880b5c9484aaf83c8a26f5bb908dfefaf6aee869a697cac91411e38741ab27d) | `0880b5c9484aaf83c8a26f5bb908dfefaf6aee869a697cac91411e38741ab27d` |
-| 🪟 Windows | [**0/56 detections**](https://www.virustotal.com/gui/file/54b4fa3f81d15821f77d450e3040e8b3951ae1a24743b1aea338793a351cd129) | `54b4fa3f81d15821f77d450e3040e8b3951ae1a24743b1aea338793a351cd129` |
-| 🐧 Linux | [**0/52 detections**](https://www.virustotal.com/gui/file/a3c333be9dbcfd25669e8cd3a954c8dc49bc16dacdd7fcd323f5706a12d6202d) | `a3c333be9dbcfd25669e8cd3a954c8dc49bc16dacdd7fcd323f5706a12d6202d` |
+| 🍎 macOS | [**0/53 detections**](https://www.virustotal.com/gui/file/9eb7ad19b588005222cec9d0d18be0bf8411479dbd0102174d652d9279ec998e) | `9eb7ad19b588005222cec9d0d18be0bf8411479dbd0102174d652d9279ec998e` |
+| 🪟 Windows | [**0/53 detections**](https://www.virustotal.com/gui/file/5d51b52b021c17a4d6232cbc431e680c07fe35e4dd094ade5a716d4eabc73993) | `5d51b52b021c17a4d6232cbc431e680c07fe35e4dd094ade5a716d4eabc73993` |
+| 🐧 Linux | [**0/48 detections**](https://www.virustotal.com/gui/file/0a914cc8d8c7317e7a2cdc6611dbbe23069b0b2b2cf1791198a5f605f0405a88) | `0a914cc8d8c7317e7a2cdc6611dbbe23069b0b2b2cf1791198a5f605f0405a88` |
 
 The SHA-256 tells you that your download is the same file VirusTotal scanned: it must match the one on the report page.
 <!-- virustotal:end -->
