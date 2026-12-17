@@ -2,6 +2,23 @@
 
 MOTO-HUB Studio is free to download from the [Releases](https://github.com/vincenzobpt/MOTO-HUB-Studio-releases/releases) page, with a free licence key from the [MOTO-HUB website](https://motohub.techub.eu/studio/licence/). Each release also carries Studio's modules, which Studio downloads by itself.
 
+## 2.17.0
+
+_Released 17 December 2026._
+
+### ✨ New
+
+- **Your whole ride on your video:** the Navigation, Weather, Now playing and Music widgets, the roadbook, the curve radar, the route profile, the road name and the speed cameras now show your ride, in the Replay and in **Dashboard over your video**. They need a ride recorded with **MOTOHUB SOLO 0.1.93 or newer**. The roadbook, the curve radar and the route profile also need a route started in MOTOHUB.
+- **More widgets from the ride:** compass, altitude, satellites, phone status and daylight show the data of the ride instead of sample values, also for rides you already have with a sensor log.
+- **Map zoom:** a new slider shows more or less road on the maps of the dashboard, so a small map can cover a larger area. It is in the Replay and in Dashboard over your video.
+- **Mini map:** it is now a real map with your route.
+- **Show in Finder / Show in Explorer:** when a film is ready, a button opens its folder.
+
+### 🔧 Fixed
+
+- **The video in the Replay plays smoothly**, at the speed of the replay.
+- **Trip metrics:** Elapsed shows the same time as the phone.
+
 ## 2.16.0
 
 _Released 15 December 2026._
