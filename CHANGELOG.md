@@ -2,6 +2,27 @@
 
 MOTO-HUB Studio is free to download from the [Releases](https://github.com/vincenzobpt/MOTO-HUB-Studio-releases/releases) page, with a free licence key from the [MOTO-HUB website](https://motohub.techub.eu/studio/licence/). Each release also carries Studio's modules, which Studio downloads by itself.
 
+## 2.18.0
+
+_Released 19 December 2026._
+
+### ✨ New
+
+- **Gear as a gauge in Dash:** four new styles for the Gear widget: Colour strip, White strip, White dial and Neon dial. On the motorcycle they need **MOTOHUB SOLO 0.1.94 or newer**.
+- **Ungroup takes more widgets apart:** most engine, trip, information and music widgets, not only Speed and Engine revs. Ungroup a piece again and each detail becomes a layer of its own. A click on the preview picks the layer under the pointer. It needs **MOTOHUB SOLO 0.1.94 or newer**.
+- **Opacity on every widget:** an app older than 0.1.94 draws those widgets solid.
+- **Night maps:** the maps go dark at night in the Replay and in your films.
+- **Carousels in your films:** a carousel turns its pages with the ride, in the Replay and in the film.
+- **Several clips at once:** choose more clips and Studio makes one film each, one after the other.
+- **The ride's clips** are listed under the map of the Replay.
+- **Zoom from the keyboard:** Cmd or Ctrl with +, − and 0 zooms and fits the dashboard. Hold Space to drag it.
+- **Resize a group:** drag its handle and everything inside changes size too.
+
+### 🔧 Fixed
+
+- **Films made by Studio** are no longer offered as clips of the ride.
+- **Opacity of the map** is the same in the Replay and in the film.
+
 ## 2.17.0
 
 _Released 17 December 2026._
