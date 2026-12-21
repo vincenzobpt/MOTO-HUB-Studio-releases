@@ -2,6 +2,22 @@
 
 MOTO-HUB Studio is free to download from the [Releases](https://github.com/vincenzobpt/MOTO-HUB-Studio-releases/releases) page, with a free licence key from the [MOTO-HUB website](https://motohub.techub.eu/studio/licence/). Each release also carries Studio's modules, which Studio downloads by itself.
 
+## 2.19.0
+
+_Released 21 December 2026._
+
+### ✨ New
+
+- **Album covers:** the music widgets show the cover of the song playing, in the Replay and in your films. The cover is saved with rides recorded with **MOTOHUB SOLO 0.1.95 or newer**.
+- **Route profile without a route:** when you rode without a MOTOHUB route, the route profile shows the heights of the ride itself. This works on your older rides too.
+
+### 🔧 Fixed
+
+- **Zoom:** a zoomed map no longer draws over the other panels.
+- **Two clips at the same time:** the Replay and the video panel now pick the right one.
+- **Carousels in your films:** pages you leave out no longer get a turn.
+- **Weather:** rides recorded with **MOTOHUB SOLO 0.1.95 or newer** keep their weather more often, also with no dashboard running.
+
 ## 2.18.0
 
 _Released 19 December 2026._
