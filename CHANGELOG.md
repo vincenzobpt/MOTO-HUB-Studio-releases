@@ -2,6 +2,15 @@
 
 MOTO-HUB Studio is free to download from the [Releases](https://github.com/vincenzobpt/MOTO-HUB-Studio-releases/releases) page, with a free licence key from the [MOTO-HUB website](https://motohub.techub.eu/studio/licence/). Each release also carries Studio's modules, which Studio downloads by itself.
 
+## 2.20.0
+
+_Released 22 December 2026._
+
+### ✨ New
+
+- **Label and Speed unit:** two new Dash widgets. **Label** shows your own words. **Speed unit** shows km/h or mph, as set on the phone. Choose the font, size, colour, alignment and a fill.
+- **Publish with your Google account:** Studio now signs in with Google to publish, the same account as Dash on the web and on the phone. You get one nickname and one list of submissions everywhere. What your licence published before joins the account.
+
 ## 2.19.0
 
 _Released 21 December 2026._
