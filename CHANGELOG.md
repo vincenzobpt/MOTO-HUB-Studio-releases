@@ -2,6 +2,20 @@
 
 MOTO-HUB Studio is free to download from the [Releases](https://github.com/vincenzobpt/MOTO-HUB-Studio-releases/releases) page, with a free licence key from the [MOTO-HUB website](https://motohub.techub.eu/studio/licence/). Each release also carries Studio's modules, which Studio downloads by itself.
 
+## 2.21.0
+
+_Released 24 December 2026._
+
+### ✨ New
+
+- **Maneuver preview:** a new Dash widget. Near a turn, a roundabout or a motorway exit it shows the real place in 3D, with a motorcycle, a car or an arrow riding the manoeuvre again and again. It needs **MOTOHUB SOLO 0.1.97 or newer** on the motorcycle.
+- **Turn icons:** Dash now draws the same turn icons as the phone, and a roundabout shows its exits.
+- **Zoomed Layout:** hold Space and drag to move it. Shift and the wheel move it sideways.
+
+### 🔧 Fixed
+
+- **G-force in your films:** the speed gauge showed values about ten times too high. It now shows real G.
+
 ## 2.20.0
 
 _Released 22 December 2026._
