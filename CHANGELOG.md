@@ -2,6 +2,31 @@
 
 MOTO-HUB Studio is free to download from the [Releases](https://github.com/vincenzobpt/MOTO-HUB-Studio-releases/releases) page, with a free licence key from the [MOTO-HUB website](https://motohub.techub.eu/studio/licence/). Each release also carries Studio's modules, which Studio downloads by itself.
 
+## 2.22.0
+
+_Released 26 December 2026._
+
+### ✨ New
+
+- **Dash in motion:** a new **Motion** page. Choose Calm, Sport or Show, and set how cards come in, the effects on the speed and the revs, and the change from day to night. **Play** and **Test ride** show it in the preview.
+- **New Dash widgets:** Alerts, Carousel, Readings bar, History, Service, Motorcycle and Video. Weather for the next hours and days, a clock with the date or a greeting, and five new speed styles.
+- **Switch dash by itself:** a sub dash opens when you start navigating, when you stop or on your own condition.
+- **Copy and paste widgets:** Cmd+C and Cmd+V (Ctrl on Windows and Linux), also from one dash to another.
+- **Several widgets in one card:** Add column and Add row, up to 4 by 4.
+- **Navigator:** the map of a dash shows the next turns, the distance left and the arrival time while MOTOHUB guides.
+- **New looks:** glass and slanted cards, round maps, a side drawer, a column that folds, and four new backgrounds.
+- **App DPI:** make the buttons and the text of an Android app smaller or bigger.
+
+A dash that uses these needs **MOTOHUB SOLO 0.1.98 or newer** on the motorcycle.
+
+### 🔧 Fixed
+
+- **Save** asks if a renamed dash is a new one, so the first one is no longer lost.
+- **A tall screen**, such as a 7" one, no longer hides My dashes and the options of a widget.
+- **Two phones** restored from the same backup both show in the list.
+- **Simulator:** a tap on the screen is a tap again, not a long press.
+- **File ▸ Open** sends a dash made in Dash to Dash.
+
 ## 2.21.0
 
 _Released 24 December 2026._
