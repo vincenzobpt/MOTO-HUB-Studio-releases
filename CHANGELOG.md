@@ -2,6 +2,23 @@
 
 MOTO-HUB Studio is free to download from the [Releases](https://github.com/vincenzobpt/MOTO-HUB-Studio-releases/releases) page, with a free licence key from the [MOTO-HUB website](https://motohub.techub.eu/studio/licence/). Each release also carries Studio's modules, which Studio downloads by itself.
 
+## 2.23.0
+
+_Released 28 December 2026._
+
+### ✨ New
+
+- **Mini app card:** put a mini app, a small web page that runs live, in a card of your dash. Pick it from the list of the mini apps on your phone. Needs the **Mini apps** module on the phone.
+- **Dock styles:** Color glass, Glass, Transparent, Bubbles, Black, Neon, a clock, and a colour for each button.
+- **Panels:** a dock button opens a panel of widgets beside the dock, all together or one at a time behind tabs. A panel can hold a Buttons card.
+- **Maneuver preview:** light colours by day. The line under a condition names the test values it was judged with.
+
+A dash that uses these needs **MOTOHUB SOLO 0.1.99 or newer** on the motorcycle.
+
+### 🔧 Fixed
+
+- One broken element can no longer stop the whole dash from drawing.
+
 ## 2.22.0
 
 _Released 26 December 2026._
