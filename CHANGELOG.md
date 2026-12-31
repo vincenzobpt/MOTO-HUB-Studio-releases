@@ -2,6 +2,25 @@
 
 MOTO-HUB Studio is free to download from the [Releases](https://github.com/vincenzobpt/MOTO-HUB-Studio-releases/releases) page, with a free licence key from the [MOTO-HUB website](https://motohub.techub.eu/studio/licence/). Each release also carries Studio's modules, which Studio downloads by itself.
 
+## 2.24.0
+
+_Released 31 December 2026._
+
+### ✨ New
+
+- **Replay of a dashboard made in Dash:** a ride now plays on its start page with the docks, not on the docks alone. Films and thumbnails show it too.
+- **Docks that come and go:** a dock has **Show when** and **Motion**, like a card, and a button can show or hide a dock.
+- **Phone widgets follow Day and Night:** they take the colours of the dashboard's theme, and their card has a **Text color**.
+- **Night map:** a new night style that keeps the town names and the detail of the day map.
+- **Zoom with the keyboard:** Cmd (Ctrl on Windows and Linux) with +, − and 0 zooms the Layout page of Dash.
+
+A dash that uses the new dock options or Text color needs **MOTOHUB SOLO 0.1.100 or newer** on the motorcycle.
+
+### 🔧 Fixed
+
+- **Maneuver preview:** when the roads around a turn cannot be downloaded, Studio says why and tries again by itself. A square corner or a long straight no longer leaves the picture empty.
+- **Films:** a film now says when the dashboard's map is on a page and is left out.
+
 ## 2.23.0
 
 _Released 28 December 2026._
